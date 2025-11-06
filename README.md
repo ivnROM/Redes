@@ -1,6 +1,6 @@
 # Trabajos Prácticos
 
-## TP1 Redes: Protocolo SNMP e implementación de Zabbix Y Grafana
+## TP2 Redes: Protocolo SNMP e implementación de Zabbix Y Grafana
 
 Este documento detalla la implementación de un sistema de **monitoreo de red** completo en un entorno virtualizado.
 * El objetivo fue adquirir experiencia en la implementación y configuración de **Zabbix** y **Grafana**, utilizando el protocolo **SNMP**.
